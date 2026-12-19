@@ -1,4 +1,30 @@
 body {
     margin: 0;
     padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+    background: #1e1e2e;
+    color: #f5f5f5;
+    overflow-x: hidden;
+}
+
+.container_junkrat {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.junkrat {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-end;
+}
+
+.junkrat img {
+    width: 150px;
+    height: auto;
 }
