@@ -39,13 +39,13 @@ body {
 }
 
 .container_junkrat:hover .junkrat img {
-    animation: bounce 0.5s infinite;
+    animation: bounce 0.5s ease-in-out infinite;
 }
 
-.container_junkrat:hover .jailbird {
+.container_junkrat:hover .junkrat .jailbird {
     animation-delay: 0.15s;
 }
 
-.container_junkrat:hover .toasted {
+.container_junkrat:hover .junkrat .toasted {
     animation-delay: 0.3s;
 }
