@@ -28,3 +28,24 @@ body {
     width: 150px;
     height: auto;
 }
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.container_junkrat:hover .junkrat img {
+    animation: bounce 0.5s infinite;
+}
+
+.container_junkrat:hover .jailbird {
+    animation-delay: 0.15s;
+}
+
+.container_junkrat:hover .toasted {
+    animation-delay: 0.3s;
+}
